@@ -1,0 +1,10 @@
+.card-img-top {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 30px auto 15px auto;
+}
+
+/*# sourceMappingURL=style.css.map */
